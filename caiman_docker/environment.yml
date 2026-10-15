@@ -3,7 +3,7 @@ channels:
 - conda-forge
 dependencies:
 - python=3.12
-- caiman>=1.11
+- caiman
 - av
 - shapely
 - cvxpy
@@ -35,6 +35,6 @@ dependencies:
 - pip:
   - antspyx
   - nd2
-  - aicspylibczi>=3.1.1
-  - fsspec>=2022.8.0
+  - aicspylibczi
+  - fsspec
   - git+https://github.com/ahwillia/netrep.git
