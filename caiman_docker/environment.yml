@@ -30,11 +30,12 @@ dependencies:
 - scikit-spatial
 - aicsimageio
 - graph-tool # not available on Windows
+- bioio
 - pip
 
 - pip:
   - antspyx
   - nd2
-  - aicspylibczi
+  - bioio-czi
   - fsspec
   - git+https://github.com/ahwillia/netrep.git
