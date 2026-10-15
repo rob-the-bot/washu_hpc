@@ -2,7 +2,7 @@ name: caiman
 channels:
 - conda-forge
 dependencies:
-- pip
+- python=3.12
 - caiman>=1.11
 - av
 - shapely
@@ -30,6 +30,8 @@ dependencies:
 - scikit-spatial
 - aicsimageio
 - graph-tool # not available on Windows
+- pip
+
 - pip:
   - antspyx
   - nd2
