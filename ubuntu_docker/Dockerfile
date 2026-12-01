@@ -24,6 +24,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     aria2 \
     # install 7z
     p7zip-full \
+    # install ssh stuff
+    openssh-server \
+    openssh-client \
     # install blas and lapack
     libblas-dev \
     liblapack-dev \
