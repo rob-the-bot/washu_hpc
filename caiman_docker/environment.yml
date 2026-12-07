@@ -38,4 +38,4 @@ dependencies:
   - nd2
   - bioio-czi
   - fsspec
-  - git+https://github.com/ahwillia/netrep.git
+  - git+https://github.com/neurostatslab/netrep.git
